@@ -6,9 +6,9 @@
 let flock;
 
 function setup() {
-  createCanvas(1500, 1500); // *** change artwork size here
+  createCanvas(1500, 1500); // *** i made the artwork size bigger
 
-  background(77, 255, 187); // *** change background colour here
+  background(77, 255, 187); // *** i changed the background colour to neon green
 
   // Add an initial set of boids into the system.
   flock = new Flock();
@@ -111,8 +111,8 @@ Boid.prototype.update = function () {
 
   // For aesthetic effect only. Draws extra lines when momentum changes.
   push();
-  stroke(187, 77, 255); // *** change line colour here
-  strokeWeight(0.5); // *** change line weight here
+  stroke(187, 77, 255); // *** i changed the line colour to neon purple
+  strokeWeight(0.5); // *** i made the line weight thicker
   line(
     this.acceleration.x * 70 + this.position.x,
     this.acceleration.y * 70 + this.position.y,
@@ -187,7 +187,7 @@ Boid.prototype.separate = function (boids) {
   }
 
   if (count > 0) {
-    stroke(255, 187, 77); // *** change line colour here
+    stroke(255, 187, 77); // *** i changed the line colour to neon orange
     strokeWeight(0.1);
     line(steer.x + this.position.x, steer.y + this.position.y, this.position.x, this.position.y);
     steer.div(count);
